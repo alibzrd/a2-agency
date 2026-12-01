@@ -7,5 +7,5 @@ export const LEGAL = {
   adresse: '27200 Vernon',      // adresse déclarée de l'entreprise (domicile ou domiciliation)
   siret: '993 497 478 00012',        // 14 chiffres
   telephone: '06 72 25 84 25',    // numéro obligatoire (peut être un numéro pro)
-  miseAJour: '7 octobre 2026',
+  miseAJour: '1er décembre 2026',
 }

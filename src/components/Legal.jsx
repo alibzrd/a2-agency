@@ -78,6 +78,7 @@ function Confidentialite() {
         <li>Web3Forms, pour la transmission du formulaire de contact vers notre messagerie ;</li>
         <li>Microsoft (Outlook), pour notre messagerie ;</li>
         <li>Vercel, pour l'hébergement du site et la mesure d'audience ;</li>
+        <li>Google (Google Analytics), pour la mesure d'audience, uniquement si vous l'acceptez ;</li>
         <li>Meta (WhatsApp), si vous choisissez de nous écrire sur WhatsApp, selon ses propres conditions.</li>
       </ul>
       <p>Certains de ces prestataires peuvent traiter des données en dehors de l'Union européenne, notamment aux États-Unis. Ces transferts sont encadrés par les garanties prévues par le RGPD (décision d'adéquation ou clauses contractuelles types).</p>
@@ -86,7 +87,10 @@ function Confidentialite() {
       <p>Les données d'une demande de contact sont conservées au maximum 3 ans après notre dernier échange. Si vous devenez client, elles sont conservées pendant la durée de notre collaboration, puis pendant les durées imposées par la loi (obligations comptables notamment).</p>
 
       <h2>Cookies et mesure d'audience</h2>
-      <p>Le site ne dépose aucun cookie. Pour connaître sa fréquentation, il utilise Vercel Web Analytics, un outil de mesure d'audience sans cookie : il compte les pages vues, le site d'où vous arrivez, le pays et le type d'appareil, sous forme de statistiques globales, sans vous identifier ni vous suivre d'un site à l'autre. L'hébergeur peut aussi enregistrer des données techniques de connexion (adresse IP, navigateur) pour assurer la sécurité et le bon fonctionnement du site.</p>
+      <p>Pour connaître sa fréquentation, le site utilise Vercel Web Analytics, un outil de mesure d'audience sans cookie : il compte les pages vues, le site d'où vous arrivez, le pays et le type d'appareil, sous forme de statistiques globales, sans vous identifier ni vous suivre d'un site à l'autre.</p>
+      <p><b>Google Analytics, avec votre accord uniquement.</b> Si vous cliquez sur « Accepter » dans le bandeau cookies, le site utilise aussi Google Analytics pour mesurer plus finement sa fréquentation : pages consultées, durée de visite, source de la visite, ville approximative, type d'appareil et prises de contact (clic sur la prise de rendez-vous, WhatsApp, email, envoi du formulaire, sans le contenu de vos messages). Google Analytics dépose alors des cookies (« _ga » et « _ga_… ») conservés 13 mois au maximum. Si vous refusez, aucun de ces cookies n'est déposé et Google Analytics n'est pas chargé.</p>
+      <p>Votre choix est enregistré dans votre navigateur pendant 6 mois. Vous pouvez le modifier à tout moment avec le lien « Cookies » en bas de chaque page ; si vous retirez votre accord, les cookies Google Analytics sont supprimés.</p>
+      <p>L'hébergeur peut aussi enregistrer des données techniques de connexion (adresse IP, navigateur) pour assurer la sécurité et le bon fonctionnement du site.</p>
 
       <h2>Vos droits</h2>
       <p>Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données. Pour les exercer, écrivez-nous à <a href={`mailto:${EMAIL}`}>{EMAIL}</a> : nous vous répondons dans un délai d'un mois.</p>
