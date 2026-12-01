@@ -81,6 +81,7 @@ export default function Contact() {
       (form.origin ? `Je vous ai connus par : ${form.origin}.\n` : '') + '\n' +
       form.message.trim()
     if (channel === 'whatsapp') {
+      window.a2Track?.('generate_lead', { method: 'whatsapp', placement: 'formulaire', besoin: form.need })
       // Certains navigateurs mobiles bloquent les nouveaux onglets : on ouvre alors WhatsApp dans la page
       const w = window.open(whatsappLink(text), '_blank', 'noopener,noreferrer')
       if (!w) window.location.href = whatsappLink(text)
@@ -112,6 +113,7 @@ export default function Contact() {
       const data = await res.json()
       if (!data.success) throw new Error(data.message)
       setStatus('sent')
+      window.a2Track?.('generate_lead', { method: 'formulaire', placement: 'formulaire', besoin: form.need })
       try { localStorage.removeItem(DRAFT_KEY) } catch { /* stockage indisponible */ }
       setForm({ name: '', email: '', need: DEFAULT_NEED, origin: '', message: '', botcheck: false })
     } catch {

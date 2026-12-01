@@ -27,7 +27,7 @@ export default function Footer() {
         </div>
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} A² Agency · Agence de communication digitale, partout en France.</p>
-          <p className="footer-legal"><a href="#mentions-legales">Mentions légales</a><a href="#confidentialite">Politique de confidentialité</a></p>
+          <p className="footer-legal"><a href="#mentions-legales">Mentions légales</a><a href="#confidentialite">Politique de confidentialité</a><a href="#cookies" data-cookie-settings>Cookies</a></p>
         </div>
       </div>
     </footer>
