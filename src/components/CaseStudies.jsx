@@ -40,7 +40,7 @@ export default function CaseStudies() {
         <div className="cases-grid" ref={row}>
           {cases.map(c => (
             <a key={c.slug} className="case-tile" href={`/realisations/${c.slug}/`}>
-              <img src={c.img} alt="" loading="lazy" width="480" height="360" />
+              <img src={c.img} alt={`Étude de cas ${c.name} : ${c.sector}`} loading="lazy" width="480" height="360" />
               <div className="case-body">
                 <small>{c.sector}</small>
                 <h3>{c.name}</h3>
