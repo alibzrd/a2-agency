@@ -1,6 +1,15 @@
 // Fichier généré par gen_blog.py : ne pas modifier à la main
 export const BLOG_POSTS = [
   {
+    "slug": "combien-posts-instagram-par-semaine",
+    "title": "Combien de posts Instagram par semaine pour un commerce ?",
+    "category": "Réseaux sociaux",
+    "date": "17 décembre 2026",
+    "iso": "2026-12-17",
+    "read": 6,
+    "text": "Publications, stories, réels : le bon rythme pour un commerce, un planning type et la méthode pour le tenir toute l'année."
+  },
+  {
     "slug": "instagram-bar-brasserie",
     "title": "Instagram pour un bar ou une brasserie : 7 idées pour remplir la salle",
     "category": "Réseaux sociaux",

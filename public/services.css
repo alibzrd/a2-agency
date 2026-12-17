@@ -333,3 +333,22 @@ footer a:hover { color: var(--text); }
 }
 @media (max-width: 560px) { .sx-trio, .sx-seasons, .sx-journey { grid-template-columns: 1fr; } }
 /* ===== fin pages secteurs ===== */
+
+/* ===== tableau dans un article ===== */
+.post-table { overflow-x: auto; margin: 22px 0 26px; border: 1px solid var(--line); border-radius: 16px; }
+.post-table table { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.5; min-width: 480px; }
+.post-table th, .post-table td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.post-table thead th { background: var(--panel); font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.post-table tbody th { color: var(--text); white-space: nowrap; }
+.post-table td { color: #d6e1eb; }
+.post-table tr:last-child th, .post-table tr:last-child td { border-bottom: 0; }
+@media (max-width: 560px) {
+  .post-table table { min-width: 0; }
+  .post-table thead { display: none; }
+  .post-table tr { display: block; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+  .post-table tr:last-child { border-bottom: 0; }
+  .post-table th, .post-table td { display: block; padding: 0; border: 0; }
+  .post-table tbody th { font-size: 17px; margin-bottom: 6px; }
+  .post-table td { font-size: 15px; margin-top: 4px; }
+  .post-table td::before { content: attr(data-l) " : "; color: var(--accent); font-weight: 600; }
+}
