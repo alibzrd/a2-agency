@@ -1,6 +1,15 @@
 // Fichier généré par gen_blog.py : ne pas modifier à la main
 export const BLOG_POSTS = [
   {
+    "slug": "apparaitre-premier-google-maps",
+    "title": "Comment apparaître en premier sur Google Maps ?",
+    "category": "Référencement local",
+    "date": "18 décembre 2026",
+    "iso": "2026-12-18",
+    "read": 7,
+    "text": "Catégorie, avis, photos, site, annuaires : les 7 leviers pour faire remonter votre commerce sur Google Maps, et les pièges à éviter."
+  },
+  {
     "slug": "combien-posts-instagram-par-semaine",
     "title": "Combien de posts Instagram par semaine pour un commerce ?",
     "category": "Réseaux sociaux",
